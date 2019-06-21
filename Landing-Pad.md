@@ -7,7 +7,7 @@ There are squirrels all over the place!
 | Squirrel      | Tree          | collected nuts |
 | ------------- |:------------- | -----:         |
 |Mr. Ni         | Oak           |  1600          |
-|Mrs. Ni        | Birk          |   12           |
-|Claude         | are neat      |    -1          |
+|Mrs. Ni        | Birch         |   12           |
+|Claude         | Giant sequoia |    -1          |
 
 [To learn more about squirrels.](https://en.wikipedia.org/wiki/Squirrel "Squirrels are awesome!")
