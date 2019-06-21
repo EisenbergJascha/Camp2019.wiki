@@ -5,7 +5,7 @@ This page was created during the MTC Camp 2019!
 
 ---
 
-[[https://github.com/EisenbergJascha/Camp2019/blob/UltimateDriver/TestImage.jpg|alt=octocat]]
+[[https://github.com/EisenbergJascha/Camp2019/blob/master/TestImage.jpg|alt=octocat]]
 
 ----
 
