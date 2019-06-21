@@ -1,1 +1,1 @@
-This is Jascha's Footer
+No squirrels to be found here. Look somewhere else!
