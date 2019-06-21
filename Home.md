@@ -1,6 +1,6 @@
-Welcome to the Camp2019 wiki!
+# Welcome to the Camp2019 wiki!
 
-Edit to the home page.
+## Edit to the home page.
 
 [[https://github.com/EisenbergJascha/Camp2019/blob/UltimateDriver/TestImage.jpg|alt=octocat]]
 
